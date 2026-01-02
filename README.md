@@ -1,16 +1,18 @@
 # gojek_prjct
 
-A new Flutter project.
+A Flutter Gojek Clone Project by
 
+AR ROSYID BAYU AQILA	: 40123170,
+NUR ALAMSYAH PUTRA		: 41123007,
+SINTIA AWALIA PUTRI		: 41123255,
+SELMA NAYA			      : 41123242.
+
+MCS - 3DC02 PTA 25/26
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Laporan Dokumentasi Project : 
+https://docs.google.com/document/d/1U2tKT-sTGj2N7mz9eib2IExr7L8RuITytwGOCvkURQ0/edit?usp=sharing
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+https://github.com/user-attachments/assets/91b7e01c-2a48-48b2-a3c4-279f999ce766
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
